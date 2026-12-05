@@ -39,8 +39,5 @@ const PRODUCTS = [
    desc:"Lampă de masă cu abajur alb și picioare negre. Prețul este pe bucată."},
   {id:"lampi-set", name:"Set 4 lămpi de masă", price:60, colors:["#f5f5f2","#222222"],
    imgs:[B+"lampi-set-1.webp",B+"lampi.gif",B+"lampi-set-2.webp"],
-   desc:"Set cu toate cele 4 modele: bule, sferă, origami și geometrică."},
-  {id:"infinity-fidget", name:"Infinity fidget", price:10, colors:["#6b7a4a"],
-   imgs:[B+"infinity-1.webp",B+"infinity.gif",B+"infinity-2.webp"],
-   desc:"Cub infinit verde, pe care îl poți plia la nesfârșit. Prețul este pe bucată."}
+   desc:"Set cu toate cele 4 modele: bule, sferă, origami și geometrică."}
 ];
